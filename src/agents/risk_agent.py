@@ -20,12 +20,6 @@ def create_risk_agent(client) -> Agent:
 
     1. Analiza los ingresos mensuales y las deudas mensuales.
 
-    2. Calcula el ratio de endeudamiento:
-       (deudas mensuales / ingresos mensuales) * 100.
-
-    3. Analiza la capacidad mensual restante:
-       ingresos mensuales - deudas mensuales.
-
     4. Considera el tipo de empleo y la antigüedad laboral
        cuando estos datos estén disponibles.
 
