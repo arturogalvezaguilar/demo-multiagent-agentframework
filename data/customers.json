@@ -1,0 +1,32 @@
+[
+  {
+    "customer_id": "C001",
+    "dni": "12345678",
+    "name": "Carlos Demo",
+    "monthly_income": 6500,
+    "monthly_debts": 1800,
+    "employment_type": "DEPENDENT",
+    "employment_months": 48,
+    "currency": "PEN"
+  },
+  {
+    "customer_id": "C002",
+    "dni": "87654321",
+    "name": "Maria Demo",
+    "monthly_income": 3200,
+    "monthly_debts": 2100,
+    "employment_type": "INDEPENDENT",
+    "employment_months": 12,
+    "currency": "PEN"
+  },
+  {
+    "customer_id": "C003",
+    "dni": "45678912",
+    "name": "Jose Demo",
+    "monthly_income": 9000,
+    "monthly_debts": 1200,
+    "employment_type": "DEPENDENT",
+    "employment_months": 72,
+    "currency": "PEN"
+  }
+]

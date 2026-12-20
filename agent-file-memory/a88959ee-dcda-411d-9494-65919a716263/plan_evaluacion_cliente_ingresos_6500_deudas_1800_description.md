@@ -1,0 +1,1 @@
+Plan breve para la evaluación preliminar de un cliente con ingresos 6500 PEN y deudas 1800 PEN.
